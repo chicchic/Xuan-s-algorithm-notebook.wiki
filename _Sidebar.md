@@ -7,7 +7,7 @@
    * 二叉树
    * 链表
    * 栈
-   * 单调栈
+   * [单调栈](https://github.com/chicchic/Xuan-s-algorithm-notebook/wiki/%E5%8D%95%E8%B0%83%E6%A0%88%E7%B3%BB%E5%88%97%E9%A2%98%E7%9B%AE%E6%80%BB%E7%BB%93)
 
 ## 做题周记
 * [3.14——3.18做题周记 主题 动态规划](https://github.com/chicchic/Xuan-s-algorithm-notebook/wiki/%E7%AE%97%E6%B3%95%E5%91%A8%E8%AE%B0)
