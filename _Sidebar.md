@@ -15,3 +15,4 @@
 * [3.28——4.1做题周记 主题 位运算](https://github.com/chicchic/Xuan-s-algorithm-notebook/wiki/3.28%E2%80%94%E2%80%944.1%E5%81%9A%E9%A2%98%E5%91%A8%E8%AE%B0-%E4%B8%BB%E9%A2%98-%E4%BD%8D%E8%BF%90%E7%AE%97)
 * [4.11——4.15做题周记主题 双指针与滑动窗口](https://github.com/chicchic/Xuan-s-algorithm-notebook/wiki/4.11%E2%80%94%E2%80%944.15%E5%81%9A%E9%A2%98%E5%91%A8%E8%AE%B0-%E4%B8%BB%E9%A2%98-%E5%8F%8C%E6%8C%87%E9%92%88%E4%B8%8E%E6%BB%91%E5%8A%A8%E7%AA%97%E5%8F%A3)
 * [4.18——4.22做题周记主题 回溯](https://github.com/chicchic/Xuan-s-algorithm-notebook/wiki/4.18%E2%80%94%E2%80%944.22%E5%81%9A%E9%A2%98%E5%91%A8%E8%AE%B0%E4%B8%BB%E9%A2%98-%E5%9B%9E%E6%BA%AF)
+* [4.25——4.29做题周记主题 二分查找](https://github.com/chicchic/Xuan-s-algorithm-notebook/wiki/4.25%E2%80%94%E2%80%944.29%E5%81%9A%E9%A2%98%E5%91%A8%E8%AE%B0%E4%B8%BB%E9%A2%98-%E4%BA%8C%E5%88%86%E6%9F%A5%E6%89%BE)
