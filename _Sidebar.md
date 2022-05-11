@@ -17,3 +17,4 @@
 * [4.18——4.22做题周记主题 回溯](https://github.com/chicchic/Xuan-s-algorithm-notebook/wiki/4.18%E2%80%94%E2%80%944.22%E5%81%9A%E9%A2%98%E5%91%A8%E8%AE%B0%E4%B8%BB%E9%A2%98-%E5%9B%9E%E6%BA%AF)
 * [4.25——4.29做题周记主题 二分查找](https://github.com/chicchic/Xuan-s-algorithm-notebook/wiki/4.25%E2%80%94%E2%80%944.29%E5%81%9A%E9%A2%98%E5%91%A8%E8%AE%B0%E4%B8%BB%E9%A2%98-%E4%BA%8C%E5%88%86%E6%9F%A5%E6%89%BE)
 * [5.2——5.6做题周记 主题 排序](https://github.com/chicchic/Xuan-s-algorithm-notebook/wiki/5.2%E2%80%94%E2%80%945.6%E5%81%9A%E9%A2%98%E5%91%A8%E8%AE%B0-%E4%B8%BB%E9%A2%98-%E6%8E%92%E5%BA%8F)
+* [5.9——5.13做题周记 主题 二叉树](https://github.com/chicchic/Xuan-s-algorithm-notebook/wiki/5.9%E2%80%94%E2%80%945.13%E5%81%9A%E9%A2%98%E5%91%A8%E8%AE%B0-%E4%B8%BB%E9%A2%98-%E4%BA%8C%E5%8F%89%E6%A0%91)
