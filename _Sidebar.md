@@ -18,3 +18,5 @@
 * [4.25——4.29做题周记主题 二分查找](https://github.com/chicchic/Xuan-s-algorithm-notebook/wiki/4.25%E2%80%94%E2%80%944.29%E5%81%9A%E9%A2%98%E5%91%A8%E8%AE%B0%E4%B8%BB%E9%A2%98-%E4%BA%8C%E5%88%86%E6%9F%A5%E6%89%BE)
 * [5.2——5.6做题周记 主题 排序](https://github.com/chicchic/Xuan-s-algorithm-notebook/wiki/5.2%E2%80%94%E2%80%945.6%E5%81%9A%E9%A2%98%E5%91%A8%E8%AE%B0-%E4%B8%BB%E9%A2%98-%E6%8E%92%E5%BA%8F)
 * [5.9——5.13做题周记 主题 二叉树](https://github.com/chicchic/Xuan-s-algorithm-notebook/wiki/5.9%E2%80%94%E2%80%945.13%E5%81%9A%E9%A2%98%E5%91%A8%E8%AE%B0-%E4%B8%BB%E9%A2%98-%E4%BA%8C%E5%8F%89%E6%A0%91)
+* [5.16——5.20做题周记 主题：设计与代码风格](https://github.com/chicchic/Xuan-s-algorithm-notebook/wiki/5.16%E2%80%94%E2%80%945.20%E5%81%9A%E9%A2%98%E5%91%A8%E8%AE%B0-%E4%B8%BB%E9%A2%98%EF%BC%9A%E8%AE%BE%E8%AE%A1%E4%B8%8E%E4%BB%A3%E7%A0%81%E9%A3%8E%E6%A0%BC)
+* [5.23——5.27做题周记 主题 栈 单调栈](https://github.com/chicchic/Xuan-s-algorithm-notebook/wiki/5.23%E2%80%94%E2%80%945.27%E5%81%9A%E9%A2%98%E5%91%A8%E8%AE%B0-%E4%B8%BB%E9%A2%98-%E6%A0%88-%E5%8D%95%E8%B0%83%E6%A0%88)
